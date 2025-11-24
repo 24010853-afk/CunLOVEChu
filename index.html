@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chu Linh - My Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="bg-decoration"></div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="content-wrapper">
+            <div class="hero-content">
+                <div class="dog-icon">🐶</div>
+                <h1 class="main-title">Chu Linh <span class="nickname">(Chu)</span></h1>
+                <p class="subtitle">Bọ cạp đáng yêu nhất hệ mặt trời</p>
+                <div class="scroll-indicator">
+                    <span>❤</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personality Section -->
+    <section id="personality" class="section personality-section">
+        <div class="container">
+            <h2 class="section-title">Đôi điều về Chu</h2>
+            <div class="cards-grid">
+                <div class="card glass-effect">
+                    <div class="card-icon">🎀</div>
+                    <h3>Nét xinh đặc biệt</h3>
+                    <p>Càng yêu lâu càng thấy xinh. Bọ cạp khó hiểu khó chiều nhưng mà dễ yêu.</p>
+                </div>
+                <div class="card glass-effect">
+                    <div class="card-icon">✨</div>
+                    <h3>Sang Trọng</h3>
+                    <p>Thần thái cuốn hút và gu thẩm mỹ tinh tế đúng là vợ anh.</p>
+                </div>
+                <div class="card glass-effect">
+                    <div class="card-icon">💖</div>
+                    <h3>Ấm Áp</h3>
+                    <p>Ngoài lạnh trong ấm, tình cảm tinh tế sâu sắc dễ dỗi huhu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <h2 class="section-title">Khoảnh Khắc Ngọt Ngào</h2>
+            <div class="gallery-container glass-effect">
+                <div class="slider">
+                    <!-- Local images -->
+                    <div class="slide active" style="background-image: url('images/anh-1.jpg')"></div>
+                    <div class="slide" style="background-image: url('images/anh-2.jpg')"></div>
+                    <div class="slide" style="background-image: url('images/anh-3.jpg')"></div>
+                    <div class="slide" style="background-image: url('images/anh-4.jpg')"></div>
+                    <div class="slide" style="background-image: url('images/anh-5.jpg')"></div>
+                    <div class="slide" style="background-image: url('images/anh-6.jpg')"></div>
+                    <div class="slide" style="background-image: url('images/anh-7.jpg')"></div>
+                    <div class="slide" style="background-image: url('images/anh-8.jpg')"></div>
+                </div>
+                <button class="nav-btn prev-btn">❮</button>
+                <button class="nav-btn next-btn">❯</button>
+                <div class="dots">
+                    <span class="dot active" onclick="goToSlide(0)"></span>
+                    <span class="dot" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                    <span class="dot" onclick="goToSlide(3)"></span>
+                    <span class="dot" onclick="goToSlide(4)"></span>
+                    <span class="dot" onclick="goToSlide(5)"></span>
+                    <span class="dot" onclick="goToSlide(6)"></span>
+                    <span class="dot" onclick="goToSlide(7)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secret Letter Section -->
+    <section id="letter" class="section letter-section">
+        <div class="container">
+            <h2 class="section-title">Gửi Em</h2>
+            <div class="envelope-container" id="envelope">
+                <div class="envelope">
+                    <div class="front">
+                        <div class="stamp">❤</div>
+                        <div class="address">To: Chu Linh</div>
+                    </div>
+                    <div class="back"></div>
+                    <div class="letter-content">
+                        <h3>Gửi Chu yêu dấu,</h3>
+                        <p>Cảm ơn em đã đến bên anh và làm cuộc sống của anh trở nên rực rỡ hơn bao giờ hết. Mỗi ngày
+                            bên em đều là một món quà...</p>
+                        <p class="signature">Yêu em nhiều!</p>
+                    </div>
+                </div>
+                <p class="instruction">Open my heart</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with ❤ for Chu Linh : Cảm ơn em đã đến bên cuộc đời của anh
+            EM làm cho cuộc sống của anh meanfully hơn và anh có thêm động lực để cố gắng.
+            Anh không dám chắc được chuyện tương lai nhưng hiện tại anh rất yêu em chắc phải sang kiếp sau mới hết. Đồng
+            hành cùng anh nhé MyLove
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
